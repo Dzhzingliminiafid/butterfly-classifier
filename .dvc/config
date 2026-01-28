@@ -1,0 +1,4 @@
+[core]
+    remote = myremote
+['remote "myremote"']
+    url = gdrive://1lsBcW8Hzefx7Q9a1s5LsTCsKOS7pgh7m
