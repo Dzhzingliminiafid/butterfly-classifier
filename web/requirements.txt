@@ -1,0 +1,5 @@
+streamlit
+numpy
+pillow
+qdrant-client==1.9.1
+scikit-learn

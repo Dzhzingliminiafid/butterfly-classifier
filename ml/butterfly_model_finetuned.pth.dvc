@@ -1,0 +1,5 @@
+outs:
+- md5: 5c0ba1f96c0c4509a96afe5629b38530
+  size: 44806475
+  hash: md5
+  path: butterfly_model_finetuned.pth

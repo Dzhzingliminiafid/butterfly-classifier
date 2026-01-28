@@ -1,0 +1,5 @@
+outs:
+- md5: d5ec17abd9459b958f922205d1a1ac57
+  size: 8708189
+  hash: md5
+  path: vectors_dataset.pt
